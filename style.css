@@ -1,0 +1,58 @@
+*{
+  margin: 0;
+  padding: 0;
+  /* font-style: ; */
+}
+
+.title{
+  height: 50px;
+  width: 100%;
+  background-color: gainsboro;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+h4{
+  font-size: 20px;
+  font-weight: 500;
+}
+
+
+.boxes{
+  height: 50%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 8rem;
+  gap:80px;
+}
+
+.box{
+  width: 200px;
+  height: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid black;
+}
+
+form{
+   display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 8rem;
+  gap: 5px;
+}
+
+#name{
+  height: 25px;
+  width: 200px;
+}
+
+button{
+  height: 30px;
+  width: 60px;
+  background-color: rgb(188, 192, 197);
+}
